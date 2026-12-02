@@ -1,15 +1,18 @@
-# tiny-checkers
+# makefun-checkers
 
-A checkers (English draughts) engine in under 4 KB of Python for the
-make.fun bounty "The strongest checkers engine in 4 KB of Python".
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/zhangsangege136-coder/makefun-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/zhangsangege136-coder/makefun-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-`main.py` is the whole engine: negamax alpha-beta with iterative deepening
-to a fixed node budget, a transposition table, capture quiescence, and a
-material + piece-square evaluation. It plays through the env at
-`MAKEFUN_ENV_URL` (`POST /game`, `POST /move`), deterministic: fixed node
-count per move, no clock, no unseeded randomness.
+A tiny checkers engine in 4 KB of Python: PVS alpha-beta search with transposition table, killer moves and quiescence, 10,000 nodes per move. Locally graded Elo 1113.
+Engine size: 3990 bytes (limit 4096 bytes).
 
-## Files
+## Run it
 
-- `main.py` — the engine (<= 4096 bytes)
-- `LICENSE` — MIT
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dxckkjj7&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
